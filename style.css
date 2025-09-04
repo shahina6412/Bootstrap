@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.container .carousel-inner {
+  width: 1152px;
+  margin: 0 auto;
+  padding: 50px;
+  background-color: rgb(207, 225, 233);
+}
+.container .carousel-inner .flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.container .carousel-inner .left h2 {
+  font-size: 64px;
+  font-weight: 500;
+  line-height: 78px;
+  color: rgb(48, 45, 45);
+}
+.container .carousel-inner .left p {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 40px;
+  color: rgb(92, 88, 88);
+  margin-bottom: 30px;
+}
+
+.container .carousel-inner .left .btn button {
+  border: none;
+  background-color: rgb(51, 146, 51);
+  color: aliceblue;
+  font-size: 20px;
+  font-weight: 500;
+  padding: 16px 32px;
+  border-radius: 10px;
+}
+.dot {
+  width: 10px !important;
+  height: 10px !important;
+  border-radius: 100%;
+  background-color: rgb(24, 124, 32) !important;
+  opacity: 0.3;
+}
